@@ -1,0 +1,16 @@
+name: vs30
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - jupyterlab
+  - ipykernel
+  - numpy
+  - pandas
+  - openpyxl
+  - geopandas
+  - pyogrio
+  - shapely
+  - matplotlib
+  - scipy
+  - rasterio
